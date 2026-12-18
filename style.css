@@ -1,0 +1,14 @@
+:root{font-family:system-ui,sans-serif;color:#233343;background:#f5f7f5;line-height:1.65}
+*{box-sizing:border-box}
+body{margin:0}
+header,main,footer{max-width:780px;margin:auto;padding:24px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:1px solid #ccd8d3}
+.brand{font-weight:700;font-size:1.15rem;color:#233343}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+a{color:#17664f;text-underline-offset:3px}
+main{padding-top:44px;padding-bottom:44px;min-height:55vh}
+h1{font-size:clamp(2rem,5vw,3rem);line-height:1.15;margin:0 0 24px;letter-spacing:-.035em}
+h2{font-size:1.35rem;margin:32px 0 8px}
+.eyebrow{color:#17664f;font-weight:600}
+.intro{font-size:1.3rem}
+footer{border-top:1px solid #ccd8d3;color:#586a64;font-size:.9rem}
